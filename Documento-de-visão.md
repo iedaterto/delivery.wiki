@@ -1,6 +1,6 @@
-**1. Introdução**
+# 1. Introdução
 
-**1.1 Propósito**
+## 1.1 Propósito0
 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução para o delivery.
 
@@ -14,3 +14,22 @@ O software, a ser implementado, deve monitorar o controle de vendas e deliverys.
 ****1.3 Visão geral****
 
 Este documento descreve os detalhes sobre as características do software hamburgueria a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+
+****2. Posição****
+
+****2.1 Oportunidade de Negócios****
+
+A forma sobre o controle dos pedidos dos clientes, na hamgurgueria, não se adequa às necessidades dos clientes. Isso ocorre devido a  nao ter controle e organizacao sobre os pedidos.
+
+Nosso projeto visa solucionar este problema por meio de um aplicativo que vai fazer o controle sobre os pedidos dos clientes.
+
+****2.2 Instrução do problema****
+
+| O problema seria  | a dificuldade sobrre o controle de pedidos  |
+| ------------- | ------------- |
+| que afeta  | clientes, dono, atendente  |
+| cujo impacto é  | pedidos duplicados  |
+| ------------- | ------------- |
+|   | Content Cell  |
+| Content Cell  | Content Cell  |
+
