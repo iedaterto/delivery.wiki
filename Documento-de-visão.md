@@ -30,6 +30,4 @@ Nosso projeto visa solucionar este problema por meio de um aplicativo que vai fa
 | que afeta  | clientes, dono, atendente  |
 | cujo impacto é  | pedidos duplicados  |
 | ------------- | ------------- |
-|   | Content Cell  |
-| Content Cell  | Content Cell  |
 
