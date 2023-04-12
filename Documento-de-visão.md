@@ -50,7 +50,7 @@ Nosso projeto visa solucionar este problema por meio de um aplicativo que vai fa
 Nome | Descrição | Responsabilidade
 -- | -- | --
 Equipe de Gestão de Projeto | hamburgueria. | gerir o desenvolvimento do produto indentifacando o problema e apontando a soluçao
-Clientes | dono, cliente | Disponibilizar informaçaos sobre a hamburgeria .
+Clientes | dono, cliente | Disponibilizar informaçaos sobre a hamburgueria .
 
 
 
