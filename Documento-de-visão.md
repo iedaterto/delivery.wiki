@@ -1,6 +1,6 @@
 # 1. Introdução
 
-## 1.1 Propósito0
+## 1.1 Propósito
 
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução para o delivery.
 
@@ -29,5 +29,35 @@ Nosso projeto visa solucionar este problema por meio de um aplicativo que vai fa
 | ------------- | ------------- |
 | que afeta  | clientes, dono, atendente  |
 | cujo impacto é  | pedidos duplicados  |
+| e uma boa solução seria  | ter um controle sobre os pedidos dos clientes, sobre os pagamentos ea hora de entrega |
+
+****2.3 Instrução de posição do produto****
+| Para  |    dono e cliente    |
 | ------------- | ------------- |
+| que  | necessita de uma ferramenta para fazer o controle dos pedidos e dos gastos |
+|o(a) | hamburgueria x |
+| que  | faz o controle na hamburgueria sobre os pedidos dos clientes, e do controle de vendas |
+| diferente do |  metodo manual de anotar os pedidos  |
+| nosso produto  |  nossa alternativa e mais eficiente para o controle do problema existente |
+
+## 3  Descrições da parte interessada
+
+**3.1 Resumo da parte interessada**
+
+
+
+
+Nome | Descrição | Responsabilidade
+-- | -- | --
+Equipe de Gestão de Projeto | hamburgueria. | gerir o desenvolvimento do produto indentifacando o problema e apontando a soluçao
+Clientes | dono, cliente | Disponibilizar informaçaos sobre a hamburgeria .
+
+
+
+
+
+
+
+
+
 
