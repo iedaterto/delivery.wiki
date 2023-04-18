@@ -59,7 +59,14 @@ Clientes | dono, cliente | Disponibilizar informaçaos sobre a hamburgueria .
 Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 -- | -- | -- | -- | --
 Gerir a Hamburgueria. | Alta | Manter o controle  de entrada/saída dos pedidos e controlar as entregas. | acabar com o metado manual que e ineficiente,que acaba atrassando os pedidos. | Exercer uma gerência mais eficiente da Hamburgueria com um software.
-Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída dos pedidos | Os responsáveis irão receber um SMS sobre a entrada e saida dos pedidos, e ter um acesso digital de acessar o historico do pedido . | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar status dos pedidos.
+Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída dos pedidos | Os responsaveis irão receber um SMS sobre a entrada e saida dos pedidos, e ter um acesso digital de acessar o historico do pedido . | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar status dos pedidos.
+
+## 4 Visão geral do produto
+
+****4.1 Perspectiva do Produto****
+
+O sistema irá oferecer uma maneira mais eficiente de controlar a entrada e saída dos pedidos dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída dos pedidos. Cada responsável terá acesso ao status do pedido do cliente, que fornecerá informações como: horas de entrega, quamdo receber o pedido,.
+
 
 
 
