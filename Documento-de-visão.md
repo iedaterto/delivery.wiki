@@ -52,6 +52,16 @@ Nome | Descrição | Responsabilidade
 Equipe de Gestão de Projeto | hamburgueria. | gerir o desenvolvimento do produto indentifacando o problema e apontando a soluçao
 Clientes | dono, cliente | Disponibilizar informaçaos sobre a hamburgueria .
 
+****3.2 Principais necessidades da parte interessada****
+
+
+
+Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
+-- | -- | -- | -- | --
+Gerir a Hamburgueria. | Alta | Manter o controle  de entrada/saída dos pedidos e controlar as entregas. | acabar com o metado manual que e ineficiente,que acaba atrassando os pedidos. | Exercer uma gerência mais eficiente da Hamburgueria com um software.
+Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída dos pedidos | Os responsáveis irão receber um SMS sobre a entrada e saida dos pedidos, e ter um acesso digital de acessar o historico do pedido . | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar status dos pedidos.
+
+
 
 
 
