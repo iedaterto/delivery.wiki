@@ -10,5 +10,5 @@ US05 | Eu como cliente desejo acompanha o meu pedido a fim de acompanhar o tempo
 US06 | Eu como dono desejo visualizar o(s) pedidos(ns) do(s) clientes(s) na qual sou responsável. | 0
 US07 | Eu como  dono desejo poder visualizar os pedidos dos clientes para verificar se as vendas. | 0
 US08 | Eu como dono desejo registrar os pedidos dos clientes para ter controle das vendas. | 0
-US09 | Eu como dono desejo visualizar os pedidos dos clientes dos quais leciono. | 0
+US09 | Eu como dono desejo visualizar os pedidos dos clientes dos quais faço. | 0
 
