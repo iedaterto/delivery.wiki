@@ -2,13 +2,13 @@
 
 Identificador | História | Pontuação
 -- | -- | --
-US01 | Eu como diretor dono manter  para organizar os alunos devidamente em suas turmas. | 0
-US02 | Eu como diretor desejo manter disciplinas para gerenciar as disciplinas que são ofertadas. | 0
-US03 | Eu como funcionário da escola desejo consultar alunos para visualizar seus dados. | 0
-US04 | Eu como diretor desejo manter os professores para melhor administração dos alunos. | 0
-US05 | Eu como aluno desejo visualizar o meu boletim a fim de acompanhar meu rendimento acadêmico. | 0
-US06 | Eu como responsável desejo visualizar o(s) boletim(ns) do(s) aluno(s) na qual sou responsável. | 0
+US01 | Eu como dono desejo manter  hamburgueria orgornizada para pedidos dos clientes. | 0
+US02 | Eu como dono desejo manter organizacao para gerenciar os pedidos que são ofertadas. | 0
+US03 | Eu como funcionário da hamburgueria desejo consultar clientes para visualizar seus pedidos. | 0
+US04 | Eu como dono desejo manter os clientes para melhor administração dos das vendas. | 0
+US05 | Eu como cliente desejo acompanha o meu pedido a fim de acompanhar o tempo de entrega. | 0
+US06 | Eu como dono desejo visualizar o(s) pedidos(ns) do(s) clientes(s) na qual sou responsável. | 0
 US07 | Eu como  dono desejo poder visualizar os pedidos dos clientes para verificar se as vendas. | 0
 US08 | Eu como dono desejo registrar os pedidos dos clientes para ter controle das vendas. | 0
-US09 | Eu comodono desejo visualizar os pedidos dos clientes dos quais leciono. | 0
+US09 | Eu como dono desejo visualizar os pedidos dos clientes dos quais leciono. | 0
 
