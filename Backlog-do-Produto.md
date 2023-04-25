@@ -2,7 +2,7 @@
 
 Identificador | História | Pontuação
 -- | -- | --
-US01 | Eu como dono desejo manter  hamburgueria orgornizada para pedidos dos clientes. | 0
+US01 | Eu como dono desejo manter  hamburgueria orgarnizada para pedidos dos clientes. | 0
 US02 | Eu como dono desejo manter organizacao para gerenciar os pedidos que são ofertadas. | 0
 US03 | Eu como funcionário da hamburgueria desejo consultar clientes para visualizar status dos pedidos. | 0
 US04 | Eu como dono desejo manter os clientes para melhor administração dos das vendas. | 0
