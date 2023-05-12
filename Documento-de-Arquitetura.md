@@ -28,7 +28,7 @@ Dono | O dono pode consultar dados dos alunos e gerar notificação
 
 Caso de Uso | Descrição
 -- | --
-UC01 - Manter cliente | Criar, alterar ou deletar um aluno.
+UC01 - Manter cliente | Criar, alterar ou deletar um pedido.
 UC02 - Registrar pedidos | Registrar uma novo pedido para um aluno.
 UC03 - Registrar suspensões | Registrar uma nova suspensão para um aluno.
 UC04 - Registrar notificação | Registrar notificação para cliente.
