@@ -30,11 +30,11 @@ Caso de Uso | Descrição
 -- | --
 UC01 - Manter cliente | Eu como cliente desejo ver o status do pedido, e acompanhar o tempo de entrega.
 UC02 - Registrar pedidos | Registrar uma novo pedido para o cliente.
-UC03 - Registrar suspensões | Registrar uma nova suspensão para um aluno.
+UC03 - Registrar pedido | Registrar um novo pedido para cliente.
 UC04 - Registrar notificação | Registrar notificação para cliente.
 UC05 - Manter Dono | desejo ter acesso as visualizaçoes dos pedidos.
-UC06 - Consultar cliente | Fazer a busca pelo o histórico de um cliente.
-UC07 - Visualizar número de faltas | Acessar quantos pedidos faltas de um determinado cliente.
+UC06 - Consultar pedido | Fazer a busca pelo o histórico de um pedido.
+UC07 - Visualizar número de pedidos | Acessar quantos pedidos sairam para um determinado cliente.
 UC08 - Visualizar pedidos | Acessar o pedido de um determinado cliente.
 UC09 - Visualizar pedidos/vendidos | Acessar o número de pedidos/ de um determinado cliente.
 UC10 - Dar nota | Adicionar notas dos pedidos.
