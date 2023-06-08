@@ -19,7 +19,7 @@ Dono | Descrição
 -- | --
 | Atedente | A atendente irá registrar os pedidos e entrada e saída||
 | Cliente | O cliente pode consultar os dados do seu pedido e será notificado da sua saída
-Dono | O dono pode consultar dados dos alunos e gerar notificação
+Dono | O dono poderá ter controle sobre os pedidos e o estoque da empresa |
 
 
 ## 2.2 Descrições de Casos de Uso
