@@ -9,7 +9,10 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este documento assuntos relacionados a  hamburgueria, desenvolvido na discplina de analise de desenvolvimento de sistema.
 .
 
-2. Visão dos Casos de Uso
+# 2. Visão dos Casos de Uso
+
+![casoDeUsoMelhor drawio](https://github.com/iedaterto/delivery/assets/127790455/d518b362-e829-45a0-86b4-94a8d8c1793e)
+
 
 
 
@@ -42,4 +45,11 @@ UC11 - Registrar entrada/saída | Registrar a hora de entrada ou saída dos pedi
 UC12 - Notificar o cliente | Mandar SMS para os clientes após entrada/saída do pedido.
 UC13 - Manter corpo docente | Criar, alterar ou deletar um membro do corpo docente.
 UC14 - Fazer login | Acessar funcionalidades do sistema.
+
+# 3 Visão Lógica 
+
+## 3.1 Classes
+![hamburgueria diagrama-Página-1 drawio](https://github.com/iedaterto/delivery/assets/127790455/eaf9b630-7c86-4bd6-a026-3ef226b35692)
+
+
 
